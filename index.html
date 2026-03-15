@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Feliz Cumpleaños</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Lato:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+  <body>
+    <!-- Pantalla de inicio -->
+    <div id="pantalla-inicio">
+      <h1 class="titulo-inicio">Feliz Cumpleaños</h1>
+      <p class="subtitulo-inicio">Para la persona más especial</p>
+      <button class="boton-inicio" id="btn-iniciar" onclick="iniciar(event)">
+        Toca<br />Aquí ♡
+      </button>
+    </div>
+
+    <!-- Círculo que se expande -->
+    <div id="circulo-expansion"></div>
+
+    <!-- Galería -->
+    <div id="galeria">
+      <h2 class="galeria-titulo">Momentos especiales</h2>
+      <p class="galeria-subtitulo">Cada foto de tí, siempre en mi corazón</p>
+
+      <div class="grid-fotos" id="grid-fotos">
+        <!-- Las tarjetas se generan con JS -->
+      </div>
+      <div class="corazon-container">
+        <span class="corazon">♥</span>
+      </div>
+
+      <button class="btn-volver" onclick="volver()">← Volver</button>
+    </div>
+
+    <!-- Modal -->
+    <div id="modal">
+      <button id="modal-cerrar" onclick="cerrarModal()">✕</button>
+      <img id="modal-img" src="" alt="Foto ampliada" />
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
